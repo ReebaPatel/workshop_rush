@@ -1,0 +1,11 @@
+type,resource,avg_bookings_affected,avg_cost_agent_aed,avg_cost_baseline_aed
+bay,B4,3.0,6335.0,6335.0
+technician,T3,3.0,3334.0,5690.0
+bay,B3,5.0,3311.0,3311.0
+technician,T1,6.0,1140.0,3391.0
+technician,T5,3.0,491.0,2489.0
+technician,T4,2.0,376.0,2171.0
+technician,T2,3.0,313.0,343.0
+bay,B2,3.0,307.0,1178.0
+bay,B1,3.0,260.0,1156.0
+bay,B5,3.0,240.0,250.0

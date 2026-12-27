@@ -1,0 +1,21 @@
+booking_id,customer,vehicle,job,equipment,duration_min,priority,requested_time,revenue_aed,fleet,sla_aed_per_hour,visits,flexible
+BK01,Omar Farooq,Ford Focus (113-HE),Brake service,general,90,2,12:15,830,False,40,8,False
+BK02,John Smith,Honda Civic (750-CJ),Brake service,general,90,1,11:00,940,True,300,7,False
+BK03,Ahmed Khan,Nissan Patrol (584-KG),Oil change,general,45,3,13:30,230,False,40,1,False
+BK04,John Smith,Nissan Patrol (199-AC),AC repair,general,90,2,11:45,1170,False,40,8,False
+BK05,Zayed Mansour,Kia Sportage (687-FJ),Brake service,general,90,1,12:30,930,True,250,7,False
+BK06,Dina Haddad,Honda Civic (815-FJ),AC repair,general,90,2,12:30,1190,False,40,1,False
+BK07,Layla Hassan,Toyota Camry (593-HB),Full service,general,120,1,10:45,1550,True,250,5,False
+BK08,Noor Saleh,Toyota Camry (145-KK),Oil change,general,45,2,14:00,230,False,40,5,False
+BK09,Sara Ali,Nissan Patrol (107-BB),Oil change,general,45,2,12:45,250,False,40,5,False
+BK10,Dina Haddad,Nissan Leaf (259-AF),EV software update,ev,45,1,10:30,560,True,300,5,False
+BK11,Zayed Mansour,BYD Atto 3 (759-KJ),EV charging-system repair,ev,75,3,08:45,3020,False,40,7,False
+BK12,Fatima Noor,Nissan Leaf (547-EJ),EV software update,ev,45,3,10:15,640,False,40,5,False
+BK13,Dina Haddad,Hyundai Ioniq 5 (747-CA),EV software update,ev,45,2,13:00,630,False,40,6,True
+BK14,Chen Wei,Hino Bus (122-KA),Heavy-vehicle suspension,heavy,180,2,08:00,4660,False,40,6,False
+BK15,Aisha Bello,Volvo FH Truck (420-FK),Heavy-vehicle suspension,heavy,180,1,10:00,4460,True,250,3,False
+BK16,John Smith,Mercedes Actros (612-DE),Heavy-vehicle suspension,heavy,180,3,09:45,4140,False,40,1,False
+BK90,Sam Wilson,Ford Focus,Oil change,general,45,3,09:30,250,False,40,1,False
+BK91,Lina Aziz,Honda Civic,Tyre & alignment,general,60,2,13:15,450,False,40,1,False
+BK93,Eva Long,Nissan Leaf,EV software update,ev,45,2,16:15,600,False,40,1,False
+BK94,Omar Farooq,Ford Focus (113-HE),Oil change,general,45,3,12:15,250,False,40,1,False

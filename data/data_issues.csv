@@ -1,0 +1,9 @@
+booking_id,issue,action
+BK90,missing duration,filled with standard 45 min for 'Oil change'
+BK90,missing revenue,filled with list price AED 250
+BK91,duration 50 min not on 15-min grid,rounded up to 60 min
+BK92,unknown job type 'Windscreen polish',dropped - needs manual review
+BK93,missing priority,defaulted to Medium (2)
+BK93,job would finish after the 17:00 booking cut-off,requested time moved to 16:15
+BK01,duplicate booking id,dropped duplicate row
+BK94,vehicle 'Ford Focus (113-HE)' double-booked with BK01,kept - flagged; the scheduler never overlaps the two jobs

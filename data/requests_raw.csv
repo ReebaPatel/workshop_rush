@@ -1,0 +1,23 @@
+revenue_aed,fleet,sla_aed_per_hour,visits,flexible,booking_id,customer,vehicle,job,equipment,duration_min,priority,requested_time
+830.0,False,40.0,8.0,False,BK01,Omar Farooq,Ford Focus (113-HE),Brake service,general,90.0,2.0,12:15
+940.0,True,300.0,7.0,False,BK02,John Smith,Honda Civic (750-CJ),Brake service,general,90.0,1.0,11:00
+230.0,False,40.0,1.0,False,BK03,Ahmed Khan,Nissan Patrol (584-KG),Oil change,general,45.0,3.0,13:30
+1170.0,False,40.0,8.0,False,BK04,John Smith,Nissan Patrol (199-AC),AC repair,general,90.0,2.0,11:45
+930.0,True,250.0,7.0,False,BK05,Zayed Mansour,Kia Sportage (687-FJ),Brake service,general,90.0,1.0,12:30
+1190.0,False,40.0,1.0,False,BK06,Dina Haddad,Honda Civic (815-FJ),AC repair,general,90.0,2.0,12:30
+1550.0,True,250.0,5.0,False,BK07,Layla Hassan,Toyota Camry (593-HB),Full service,general,120.0,1.0,10:45
+230.0,False,40.0,5.0,False,BK08,Noor Saleh,Toyota Camry (145-KK),Oil change,general,45.0,2.0,14:00
+250.0,False,40.0,5.0,False,BK09,Sara Ali,Nissan Patrol (107-BB),Oil change,general,45.0,2.0,12:45
+560.0,True,300.0,5.0,False,BK10,Dina Haddad,Nissan Leaf (259-AF),EV software update,ev,45.0,1.0,10:30
+3020.0,False,40.0,7.0,False,BK11,Zayed Mansour,BYD Atto 3 (759-KJ),EV charging-system repair,ev,75.0,3.0,08:45
+640.0,False,40.0,5.0,False,BK12,Fatima Noor,Nissan Leaf (547-EJ),EV software update,ev,45.0,3.0,10:15
+630.0,False,40.0,6.0,True,BK13,Dina Haddad,Hyundai Ioniq 5 (747-CA),EV software update,ev,45.0,2.0,13:00
+4660.0,False,40.0,6.0,False,BK14,Chen Wei,Hino Bus (122-KA),Heavy-vehicle suspension,heavy,180.0,2.0,08:00
+4460.0,True,250.0,3.0,False,BK15,Aisha Bello,Volvo FH Truck (420-FK),Heavy-vehicle suspension,heavy,180.0,1.0,10:00
+4140.0,False,40.0,1.0,False,BK16,John Smith,Mercedes Actros (612-DE),Heavy-vehicle suspension,heavy,180.0,3.0,09:45
+,,,,,BK90,Sam Wilson,Ford Focus,Oil change,general,,3.0,09:30
+450.0,,,,,BK91,Lina Aziz,Honda Civic,Tyre & alignment,general,50.0,2.0,13:10
+,,,,,BK92,Mo Salah,Kia Sportage,Windscreen polish,general,30.0,3.0,11:00
+600.0,,,,,BK93,Eva Long,Nissan Leaf,EV software update,ev,45.0,,17:45
+250.0,,,,,BK01,Duplicate Row,Toyota Camry,Oil change,general,45.0,3.0,08:00
+250.0,,,,,BK94,Omar Farooq,Ford Focus (113-HE),Oil change,general,45.0,3.0,12:15

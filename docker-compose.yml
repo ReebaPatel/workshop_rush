@@ -1,0 +1,32 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./results:/app/results
+  # One-off tasks:  docker compose --profile tools run --rm benchmark
+  benchmark:
+    build: .
+    profiles: ["tools"]
+    command: ["python", "-m", "workshop.benchmark", "60"]
+    volumes:
+      - ./results:/app/results
+  regenerate-data:
+    build: .
+    profiles: ["tools"]
+    command: ["python", "-m", "workshop.datagen"]
+    volumes:
+      - ./data:/app/data
+  # Safety tests: every proposed plan must pass the independent validator
+  test:
+    build: .
+    profiles: ["tools"]
+    command: ["python", "-m", "tests.test_regression"]
+  # Generalisation: benchmark repeated on 5 different synthetic workshop days
+  multiday:
+    build: .
+    profiles: ["tools"]
+    command: ["python", "-m", "workshop.benchmark", "multiday"]
+    volumes:
+      - ./results:/app/results
